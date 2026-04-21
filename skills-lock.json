@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "skills": {
+    "cinematic-script-writer": {
+      "source": "praveenspeaks/cinematic-script-writer",
+      "sourceType": "github",
+      "computedHash": "2e5433a50ce88e9efed4ad30666b94a7efcb8784b1e40fba274d93d4b350880a"
+    },
+    "filmmaker": {
+      "source": "dylantarre/animation-principles",
+      "sourceType": "github",
+      "computedHash": "77becbc8dc07cda7f53812bd38a4424a7dd154b335cc9dd39e121cdcb884c775"
+    },
+    "marketing-psychology": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "computedHash": "5b8654c4d6db63d9da55f7cd56f2babd92e602b089e96a86ef38c7f547f51d52"
+    },
+    "video-producer": {
+      "source": "daffy0208/ai-dev-standards",
+      "sourceType": "github",
+      "computedHash": "9e70d4d59181d5a855dfc53fa70e44ddae666a27ecef7ef2c97d437191f04d9c"
+    }
+  }
+}
