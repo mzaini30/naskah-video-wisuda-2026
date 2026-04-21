@@ -1,3 +1,10 @@
-Buatkan naskah video untuk wisuda santri MABAIZ (Madrasah Baitul Izzah) + Kuttab Baitul Izzah
-Pada ./mc.txt itu naskah video MC. Jadi, kan MC ada dua ya: Ustadz Komatsu dari Kuttab dan Ustadz Zakki dari Madrasah. Nah, ceritanya itu masing-masing di kesibukannya. Ustadz Zakki lagi menerima syahadah santri dan Ustadz Komatsu lagi menerima anak-anak Kuttab setoran bacaan Quran. Kemudian, masing-masing dari mereka ditelpon oleh Ustadz Iskandar (kepala Kuttab + kepala Madrasah) untuk pertemuan. Akhirnya pertemuan yang sangat penting, membahas konsep wisuda. Terus, close up video masing-masing mereka menggunakan jas dan endingnya adalah memasuki panggung
-Pada ./iklan.txt itu menunjukkan Madrasah Baitul Izzah dengan program menghafal Qurannya, muhadoroh bahasa Arab, belajar diniyah, bermain sepak bola, terus kegiatan-kegiatan putrinya juga seperti menghafal Quran (dan lain-lain, sama seperti yang aku sebutkan sebelumnya), dan kegiatan-kegiatan lain khas santri. Kamu pasti paham
+Pada ./mc.txt yang bagian ini:
+### [SCENE 1: KESIBUKAN DI MADRASAH]
+**INT. KANTOR MADRASAH - DAY**
+**[Shot: Close-up - Eye Level]**
+USTADZ ZAKKI sedang duduk dengan tenang. Kamera fokus pada tangannya yang memegang pena, perlahan menandatangani lembar "Syahadah Tahfidz Al-Quran". 
+
+**[Shot: Medium Shot - Side Profile]**
+Di sekelilingnya terdapat tumpukan berkas santri. Ia menghela nafas syukur, tersenyum kecil melihat nama-nama santri yang telah tuntas hafalannya. Pencahayaan alami (Natural Window Light) memberikan kesan hangat dan tulus.
+
+Itu diganti dengan scene Ustadz Zakki sedang menerima setoran syahadah santri. Jadi, syahadah itu adalah ujian 5 juz santri, dibacakan di hadapan musyrif, tanpa melihat Quran 
